@@ -2,7 +2,7 @@
 #X declare -path else;
 #X obj 791 8 declare -path else;
 #X text 11 381 As for [hip~] \, a zero at 1 removes 0 Hz \, but we have a decay curve from Nyquist until it reaches 0 Hz. With the pole coefficient we can add gain to lower frequencies and compensate for this loss \, so it acts like a frequency cutoff., f 51;
-#X obj 481 144 zbiplot;
+#X obj 481 144 zbiplot 450 0 255 255 255 0 0 0 220 40 40 40 40 220 0 0 2;
 #N canvas 172 222 1298 509 coefficients 0;
 #X obj 52 120 clip 0 1;
 #X obj 52 82 hz2rad;

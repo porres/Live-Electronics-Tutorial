@@ -1,6 +1,6 @@
 #N canvas 292 38 895 747 12;
 #X declare -path else;
-#X obj 64 183 hsl 128 15 20 22050 1 1 empty set-Hz empty -2 -8 0 10 #b8b8b8 #000000 #000000 4700 1;
+#X obj 64 183 hsl 128 15 20 22050 1 1 empty set-Hz empty -2 -8 0 10 #b8b8b8 #000000 #000000 5836 1;
 #X obj 73 239 s \$0-hz;
 #X floatatom 61 206 8 0 0 0 - - - 0;
 #X text 132 206 Hz;
@@ -31,7 +31,7 @@
 #X obj 98 600 lop2~;
 #X obj 130 531 r \$0-hz;
 #X obj 98 658 out~;
-#X text 28 23 The [lop2~] is actually the exact same one pole filter as [lop~] with the same filter formula. The difference is in the frequency conversion to the filter coefficient formula \, which is more accurate and wroks well for higher frequencies. Another difference is on how the equation is implemented. It is different but it is mathematically equivalent., f 52;
+#X text 39 16 The [lop2~] is actually the exact same one pole filter as [lop~] with the same filter formula. The difference is in the frequency conversion to the filter coefficient formula \, which is more accurate and wroks well for higher frequencies. Another difference is on how the equation is implemented. It is different but it is mathematically equivalent., f 50;
 #X text 221 222 This is a more accurate formula from the input in radians. It works for frequencies above 7 khz., f 24;
 #X obj 686 152 r \$0-coeff;
 #X text 469 68 This is the filter formula from the last example \, which is: y[n] = a*x[n] + b*y[-1], f 49;

@@ -37,7 +37,6 @@
 #X obj 87 165 initmess 500;
 #X obj 287 165 declare -path else;
 #X obj 550 136 out~;
-#X text 47 41 The [lop~] object is a one pole filter. let's see how to implement it. First we convert the frequency from hertz to radians per sample and use this value as a basis for both the pole and input gain coefficients. But since a maximum value for the coefficient is one \, the maximum frequency input is about 7 Khz., f 61;
 #X listbox 694 630 27 0 0 0 - - - 0;
 #X text 527 398 And here's also how to implement it with [biquad~]. We just use the input gain coefficient the coefficient for the first pole. The other coefficients are just zeroed out. Unlike the other options \, you cannot control the filter parameter with a signal input., f 55;
 #X text 169 602 could be a signal, f 8;
@@ -69,6 +68,7 @@
 #X text 575 352 see how to get there -->;
 #X text 669 142 Note you could have a 2nd inlet for signals for controlling the coefficient value, f 31;
 #X text 187 257 As seen way back \, radians per sample is just another measure for frequencies and tells you how much the phase (in radians) changes from one sample to the next. Using this as a filter coefficient is not accurate but works approximately well \, specially for lower frequencies. The choice for using it in this Vanilla filter is because it is a cheap and efficient conversion. The [lop2~] object that we'll see next uses a more accurate conversion., f 42;
+#X text 47 41 The [lop~] object is a one pole filter. Let's check how to implement it. First we convert the frequency from hertz to radians per sample and use this value as a basis for both the pole and input gain coefficients. But since a maximum value for the coefficient is one \, the maximum frequency input is about 7 Khz., f 61;
 #X connect 0 0 19 0;
 #X connect 1 0 5 0;
 #X connect 2 0 9 0;
@@ -85,17 +85,17 @@
 #X connect 15 0 7 0;
 #X connect 21 0 11 1;
 #X connect 21 0 12 0;
-#X connect 24 0 45 0;
+#X connect 24 0 44 0;
+#X connect 25 0 41 0;
 #X connect 25 0 42 0;
-#X connect 25 0 43 0;
 #X connect 27 0 33 0;
 #X connect 28 0 27 0;
 #X connect 29 0 30 0;
 #X connect 29 1 31 2;
 #X connect 30 0 31 0;
 #X connect 31 0 27 0;
-#X connect 31 0 38 0;
+#X connect 31 0 37 0;
 #X connect 32 0 29 0;
 #X connect 34 0 1 0;
-#X connect 43 0 44 0;
-#X connect 45 0 36 0;
+#X connect 42 0 43 0;
+#X connect 44 0 36 0;

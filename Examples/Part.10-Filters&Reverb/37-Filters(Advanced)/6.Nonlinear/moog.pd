@@ -1,4 +1,4 @@
-#N canvas 574 77 707 640 12;
+#N canvas 352 95 707 640 12;
 #X obj 351 213 hz2rad;
 #X obj 351 242 v r;
 #X obj 429 222 v q;
@@ -25,6 +25,7 @@
 #X text 201 75 drive;
 #X obj 85 114 bl.saw~ 50;
 #X obj 57 408 bob~;
+#X obj 146 407 moog~;
 #X connect 0 0 1 0;
 #X connect 4 0 6 0;
 #X connect 4 0 8 0;
@@ -43,3 +44,4 @@
 #X connect 20 0 22 1;
 #X connect 21 0 22 0;
 #X connect 22 0 10 0;
+#X connect 24 0 21 0;
