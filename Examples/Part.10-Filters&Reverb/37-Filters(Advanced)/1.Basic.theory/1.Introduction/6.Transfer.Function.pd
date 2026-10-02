@@ -8,7 +8,7 @@
 #X text 169 254 x(n) => [ h(n) ] => y(n);
 #X text 468 32 In the transfer function notation we have a function of complex frequency and capital letters:, f 52;
 #X text 472 127 And since a convolution in the time domain is the same as a multiplication in the frequency domain \, we have:, f 54;
-#N canvas 567 204 531 489 FIR 1;
+#N canvas 567 204 531 489 FIR 0;
 #X obj 78 93 cnv 15 350 25 empty empty empty 5 12 0 14 #e0e0e0 #404040 0;
 #X obj 67 218 cnv 15 390 30 empty empty empty 5 12 0 14 #e0e0e0 #404040 0;
 #X obj 78 414 cnv 15 355 50 empty empty empty 5 12 0 14 #fcc4c4 #404040 0;

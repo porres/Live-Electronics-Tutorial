@@ -17,7 +17,7 @@
 #X text 714 463 1 - a * z^-1;
 #X text 118 461 1 - b1 * z^-1 - b2 * z^-2;
 #X obj 581 324 out~;
-#N canvas 259 23 692 706 get-H(z) 0;
+#N canvas 259 33 692 706 get-H(z) 0;
 #X obj 165 56 cnv 15 330 40 empty empty empty 5 12 0 14 #e0e0e0 #404040 0;
 #X obj 188 609 cnv 15 290 50 empty empty empty 5 12 0 14 #e0ccd0 #404040 0;
 #X text 173 59 y(n) = a0 * x(n) + a1 * x(n-1) + a2 * x(n-2) + b1 * y(n-1) + b2 * y(n-2), f 44;
@@ -51,7 +51,7 @@
 #X obj 733 24 declare -path else;
 #X text 757 218 <= pole coefficient;
 #X text 657 283 =;
-#X obj 78 117 pic 0 ../files/SOS.gif empty empty 0 0;
+#X obj 78 117 pic 0 ../../files/SOS.gif empty empty 0 0;
 #X text 39 323 Hence \, a1 & a2 are the Zeros and b1 & b2 are the Poles (note that a0 isn't a zero \, but an input gain coefficient). In a transfer function \, the Zeroes are the numerators \, and poles the denominator. Open [pd get-H(z)] to see how to derive this transfer function from the difference equation., f 61;
 #X text 511 118 The [rpole~] object is a one pole filter object provided as a native object in Pd. It takes a pole coefficient in the right inlet. This is nothing but the IIR filter example we've already seen in the previous examples., f 57;
 #X text 575 411 The Transfer Function:;

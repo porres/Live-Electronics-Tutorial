@@ -1,4 +1,4 @@
-#N canvas 349 56 939 723 12;
+#N canvas 349 56 930 835 12;
 #X declare -path else;
 #X obj 439 76 vsl 22 157 0 1.1 0 0 \$0-gain-send \$0-gain empty 0 -9 0 10 #404040 #fc0400 #000000 0 1;
 #X obj 446 124 cnv 5 5 5 empty empty G 0 0 0 14 #404040 #fcfcfc 0;
@@ -41,7 +41,7 @@
 #X obj 499 172 allpass.2nd~;
 #X text 261 27 Note that all of these filters are also implemented in single separate objects in the ELSE library \, and the main difference is that they take signal input to control the parameters. Another difference is that only [eq~] \, [lowshelf~] and [highshelf~] have a gain input., f 54;
 #X text 273 228 see also: [bicoeff];
-#X obj 265 262 bicoeff 450 150 peaking 1000 0.5 0 0;
+#X obj 265 262 bicoeff 450 150 eq 1000 0.5 0 0 #ffffff #bbbbcc #dcdcdc 0 0 1;
 #X connect 0 0 9 0;
 #X connect 1 0 9 0;
 #X connect 2 0 9 0;
@@ -389,7 +389,7 @@
 #X obj 461 16 r \$0-coeffs;
 #X obj 461 45 insert coeff;
 #X msg 421 45 \$3;
-#X obj 461 74 zbiplot;
+#X obj 461 74 zbiplot 450 0 255 255 255 0 0 0 220 40 40 40 40 220 0 0 2;
 #X obj 13 525 biplot;
 #X obj 13 497 r \$0-coeffs;
 #X text 29 104 Check this subpatch with a vanilla implementation of all these biquad coefficient calculations., f 50;
@@ -398,8 +398,6 @@
 #X floatatom 398 280 6 0 0 0 - - - 0;
 #X text 29 41 The filter equations from Robert Bristow-Johnson's "Cookbook formulae for audio EQ biquad filter coefficients" is the basis of the [bicoeff] and [bicoeff2] objects., f 50;
 #X text 226 158 <-- open;
-#X listbox 120 485 20 0 0 0 - - - 0;
-#X obj 42 433 bng 19 250 50 0 empty empty empty 0 -10 0 12 #fcfcfc #000000 #000000;
 #X connect 0 0 30 0;
 #X connect 4 0 6 0;
 #X connect 5 0 4 0;
@@ -407,7 +405,6 @@
 #X connect 9 0 14 0;
 #X connect 11 0 14 2;
 #X connect 14 0 10 0;
-#X connect 14 0 33 0;
 #X connect 15 0 4 0;
 #X connect 17 0 14 0;
 #X connect 18 0 14 1;
@@ -416,4 +413,3 @@
 #X connect 22 0 24 0;
 #X connect 23 0 0 0;
 #X connect 26 0 25 0;
-#X connect 34 0 9 0;

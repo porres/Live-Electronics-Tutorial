@@ -22,7 +22,7 @@
 #X obj 458 509 nbx 5 14 -1e+37 1e+37 0 0 empty empty empty 0 -8 0 10 #dcdcdc #000000 #000000 0 256;
 #X text 382 484 time;
 #X text 456 488 feedback;
-#X text 96 527 This is the base of the [ping.pong~] object \, an abstraction from ELSE., f 24;
+#X text 86 519 This is the base of the [ping.pong~] object \, an abstraction from ELSE., f 24;
 #X obj 48 85 rand.i 36 60;
 #X obj 373 16 declare -path else;
 #X obj 333 583 out~;
@@ -37,6 +37,8 @@
 #X obj 375 220 f2s~;
 #X obj 310 310 f2s~;
 #X obj 164 197 f2s~;
+#X obj 123 604 ping.pong.mc~;
+#X text 88 636 A variant with mc output;
 #X connect 0 0 26 0;
 #X connect 0 0 27 0;
 #X connect 1 0 0 1;

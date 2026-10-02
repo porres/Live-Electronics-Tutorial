@@ -1,4 +1,4 @@
-#N canvas 426 38 812 451 12;
+#N canvas 426 38 872 467 12;
 #X declare -path else;
 #X obj 625 23 declare -path else;
 #X obj 294 358 out~;
@@ -11,7 +11,10 @@
 #X text 149 275 center frequcny -->;
 #X text 29 26 [gendyn~] is based on Xenakis' 'GenDyn' algorithm \, a technique for stochastic synthesis that is based on Brownian motion (a type of random walk). You can go back to Part.04-Control and revise the chapter 20-Stochastic for a basis on stochastic processes and what brownian motion is., f 65;
 #X obj 543 107 else/gendyn.m~;
-#A saved 50 8 1 10 10;
+#A saved 50 8 1 10 10 1;
+#A saved;
+#A saved;
+#A saved;
 #A saved;
 #A saved;
 #A saved;

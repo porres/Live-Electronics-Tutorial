@@ -1,6 +1,6 @@
 #N canvas 232 61 1095 758 12;
 #X declare -path else;
-#X obj 900 69 declare -path else;
+#X obj 922 120 declare -path else;
 #X obj 46 173 keyboard 17 80 4 1 0 0 empty empty;
 #X obj 46 140 note.in;
 #X obj 46 269 mono~ 25, f 30;
@@ -155,8 +155,8 @@
 #A saved;
 #A saved;
 #X obj 580 268 voices~ 4;
-#X text 630 40 And this is a polyphonic version that we can implement by just having [voices~] instead of [mono~]., f 32;
 #X text 50 29 This is kinda the same patch as the last one \, but a bit more simplified with a single VCO/ADSR and composed of MERDA modules. Note that the [vcf.m~] object has an input for keyboard tracking \, which makes things easier. Note also that [adsr.m~] has a normalize button and that we're always syncing the LFO below. Check the help files of the objects and click on them to see the parameters on a detached window., f 74;
+#X text 657 42 And this is a polyphonic version that we can implement by just having [voices~] instead of [mono~] (without lfo syncing though)., f 40;
 #X connect 1 0 3 0;
 #X connect 2 0 1 0;
 #X connect 3 0 9 0;
@@ -191,4 +191,3 @@
 #X connect 26 0 21 0;
 #X connect 26 0 22 0;
 #X connect 26 1 17 0;
-#X connect 26 1 18 2;

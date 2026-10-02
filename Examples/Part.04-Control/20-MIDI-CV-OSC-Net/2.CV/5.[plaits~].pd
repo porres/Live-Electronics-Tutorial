@@ -22,7 +22,17 @@
 #X text 46 79 The code of this original module takes pitch input in CV (so \, V/oct) taking into consideration an explicit voltage value in the -5v to 5v range. For this Pd object though this has been disconsidered. Instead \, a 'cv' input with audio signal is from -1 to 1 \, where The 0V referenceis middle C (MIDI Pitch 60). The object can also take frequency input in MIDI or herts (the default)., f 75;
 #X text 352 393 convert MIDI to "CV";
 #X obj 566 337 plaits.m~;
-#A saved 0 0.5 0.5 0.5 0 0.5 0.5 0 0 0 0 1 0 1;
+#A saved 0 0.5 0.5 0.5 0 0.5 0.5 0 0 0 0 1 0 1 1;
+#A saved;
+#A saved;
+#A saved;
+#A saved;
+#A saved;
+#A saved;
+#A saved;
+#A saved;
+#A saved;
+#A saved;
 #A saved;
 #A saved;
 #A saved;

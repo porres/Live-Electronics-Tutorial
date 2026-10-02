@@ -201,13 +201,13 @@
 #X connect 43 0 32 0;
 #X restore 156 291 pd pvoc-live;
 #X f 18;
-#X obj 155 153 play.file~ bubul.mp3 1 1;
+#X obj 156 153 play.file~ bubul.mp3 1 1;
 #N canvas 116 101 450 300 del 0;
 #X obj 37 37 inlet~;
 #X obj 54 100 delwrite~ \$0-buffer 10000;
 #X obj 55 193 outlet~;
 #X connect 0 0 1 0;
-#X restore 155 177 pd del;
+#X restore 156 177 pd del;
 #X connect 1 0 11 2;
 #X connect 2 0 1 0;
 #X connect 3 0 11 1;
