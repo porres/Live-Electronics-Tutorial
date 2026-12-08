@@ -211,6 +211,8 @@
 #X obj 590 457 s \$0-biplot;
 #X obj 33 549 r \$0-biplot;
 #X text 641 488 One can use [biquad~] as well. We just add to the list two zeros that represent the unused 2-Zeros \, below we plot the response., f 36;
+#X text 754 342 Just remember ELSE also has [bp2~] as a variant with more functionalities such as signal input an MC support., f 20;
+#X obj 852 424 bp2~;
 #X connect 0 0 1 0;
 #X connect 0 1 1 1;
 #X connect 1 0 21 0;

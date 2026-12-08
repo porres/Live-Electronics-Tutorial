@@ -17,7 +17,7 @@
 #X obj 397 179 osc~ 440;
 #X obj 397 254 graph~;
 #X text 393 48 In this tutorial \, the [graph~] abstraction from ELSE is used a lot \, and it's a simple abstraction based on this structe \, with an array and [tabwrite~]., f 25;
-#X obj 699 244 scope~ 254 163 8 3 63 -1 1 0 0 0 0 30 30 30 190 190 190 160 160 160 0 empty;
+#X obj 699 244 scope~ 254 163 8 3 63 -1 1 0 0 0 0 #1e1e1e #bebebe #a0a0a0 0 empty 0 0 1 1 1 1 1;
 #X obj 699 191 osc~ 440;
 #X text 685 115 ELSE also offers [scope~] \, which is a proper oscilloscope and a compiled GUI object., f 37;
 #X text 554 451 Check the help file of both objects above;

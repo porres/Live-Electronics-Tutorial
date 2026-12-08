@@ -1,6 +1,6 @@
 #N canvas 250 84 1112 684 12;
 #X declare -path else;
-#X obj 301 453 imp~ 100;
+#X obj 301 456 imp~ 100;
 #X obj 271 525 out~;
 #X obj 944 15 declare -path else;
 #X obj 428 84 sig~ 100;
@@ -40,7 +40,7 @@
 #X text 698 44 Now we envelope the output with a hann window. The ramp that feeds the hann envelope is also in ("hard") sync with the master frequency as we multiply its phase to the ratio. The bandwidth controls how wide the window is. Since the ratio to the fundamental is usually higher than 1 and the envelope input is from 0 to 1 \, you have an out of bounds region that stays at zero amplitude. Even if the ratio is one \, you get rid of the dicontinuities from hard syncing. Anyway \, this is the basis of the [formant~] object from ELSE \, which is based on the SuperCollider UGen with the same name. Compare below., f 53;
 #X obj 271 486 sine~ 470;
 #X text 26 327 The first technique we'll look into is just a hard sync with an envelope. So let's start with a curde \, harsh and mercyless Hard Sync. See how you can hear a 100 Hz fundamental and a formant peak. Note that the "formant" frequency is at 470 hz \, but we don't hear it since we can only hear harmonics of the fundamental (or master) frequency. So we end up hearing more a 5th harmonic (a major third)., f 54;
-#X text 670 534 An important parameter is the bandwidth \, which controls how narrow the window is. The narrower it is \, the more it looks like an impulse. Hence \, the spectrum also spreads out and sounds more like an impulse which \, as we've seen before \, is a broad spectrum where all partials have the same weight. Therefore \, the spectrum is broaden and has a bigger bandwidth \, while a smaller bandwidth concentrates on the formant/partial region., f 57;
+#X text 677 525 An important parameter is the bandwidth \, which controls how narrow the window is. The narrower it is \, the more it looks like an impulse. Hence \, the spectrum also spreads out and sounds more like an impulse which \, as we've seen before \, is a broad spectrum where all partials have the same weight. Therefore \, the spectrum is broaden and has a bigger bandwidth \, while a smaller bandwidth concentrates on the formant/partial region. And also worth noting is that this process also involves Amplitude Modulation artifacts!, f 57;
 #X connect 0 0 38 1;
 #X connect 3 0 5 1;
 #X connect 3 0 9 0;

@@ -1,4 +1,4 @@
-#N canvas 513 44 557 674 12;
+#N canvas 513 44 557 739 12;
 #X declare -path else;
 #X obj 101 382 nbx 5 14 -1e+37 1e+37 0 0 empty \$0-speed empty 0 -8 0 10 #dcdcdc #000000 #000000 0 256;
 #X obj 176 382 nbx 5 14 -1e+37 1e+37 0 0 empty \$0-transpo empty 0 -8 0 10 #dcdcdc #000000 #000000 0 256;
@@ -539,6 +539,8 @@
 #X obj 374 28 declare -path else;
 #X text 61 69 Here we have a more mathematically complicated version of the last example as it avoids the phase computation. This is needed for implementing Miller Puckette's "phase-locked" algorithm. It's also a bit more accurate and efficient. This patch also allows changing the window size., f 63;
 #X text 61 151 The "Phase-Lock" makes it more stable \, specially for very slow speeds \, or even when freezing (with a speed of 0). Check first the [pd Cartesian] example and then the variation with the phase locking ([pd Cartesian(pd phase.lock)])., f 63;
+#X obj 307 661 pvoc.player.mc~;
+#X text 115 662 There's also a MC version:;
 #X connect 0 0 11 1;
 #X connect 1 0 11 2;
 #X connect 2 0 22 3;

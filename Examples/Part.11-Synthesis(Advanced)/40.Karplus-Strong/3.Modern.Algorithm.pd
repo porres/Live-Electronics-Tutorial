@@ -72,7 +72,7 @@
 #X connect 20 0 18 0;
 #X restore 80 546 pd Feedback_Lowpass_1st;
 #X f 25;
-#N canvas 138 71 511 556 Feedback_Lowpass_2nd 0;
+#N canvas 445 182 511 556 Feedback_Lowpass_2nd 0;
 #X obj 165 58 inlet;
 #X obj 292 53 inlet;
 #X text 283 32 feedback;

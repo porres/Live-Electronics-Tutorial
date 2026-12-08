@@ -1,4 +1,4 @@
-#N canvas 650 38 656 523 12;
+#N canvas 526 33 660 770 12;
 #X declare -path else;
 #X obj 378 26 declare -path else;
 #X obj 222 388 bng 18 250 50 0 empty empty empty 17 7 0 10 #dcdcdc #000000 #000000;
@@ -26,6 +26,18 @@
 #X floatatom 32 263 5 0 0 0 - - - 0;
 #X text 34 241 bpm;
 #X obj 126 394 float2imp~;
+#X msg 151 627 1/4;
+#X floatatom 151 690 9 0 0 0 - - - 0;
+#X obj 151 658 beat2ms 90;
+#X obj 278 658 ms2beat 90;
+#X msg 278 627 1000;
+#X symbolatom 278 690 10 0 0 0 - - - 0;
+#X listbox 406 683 11 0 0 0 - - - 0;
+#X msg 406 619 8n;
+#X msg 440 619 16n;
+#X msg 373 619 4n;
+#X obj 406 654 dur2beat;
+#X text 65 521 Check also these other objetcs which are tools for note durations. Beat/ms convert to and from fractions to time in ms according to a given BPM tempo (90 below). The [dur2beat] object does something different. It converts from a specific and simple notation syntax to fractions. As we'll see later \, the factional notation is also useful for the [score] objects., f 74;
 #X connect 6 0 1 0;
 #X connect 6 1 3 0;
 #X connect 6 2 14 0;
@@ -41,3 +53,11 @@
 #X connect 22 0 20 0;
 #X connect 23 0 22 0;
 #X connect 25 0 8 0;
+#X connect 26 0 28 0;
+#X connect 28 0 27 0;
+#X connect 29 0 31 0;
+#X connect 30 0 29 0;
+#X connect 33 0 36 0;
+#X connect 34 0 36 0;
+#X connect 35 0 36 0;
+#X connect 36 0 32 0;
