@@ -19,7 +19,7 @@
 #A saved;
 #A saved;
 #X obj 232 334 adsr.m~;
-#A saved 50 10 0.75 1500 1 0 0 0 0 -1 0 -1 1;
+#A saved 50 10 0.75 1500 1 0 0 0 0 -1 -1 0 0;
 #A saved;
 #A saved;
 #A saved;
@@ -49,7 +49,7 @@
 #X obj 192 671 out~;
 #X obj 380 393 *~ 0.1;
 #X obj 46 360 vco.m~;
-#A saved 0 0 0 2 0.5 0 0 0 0 0;
+#A saved 0 0 0 2 0.5 0 0 0 0 0 0;
 #A saved;
 #A saved;
 #A saved;
@@ -95,7 +95,7 @@
 #A saved;
 #A saved;
 #X obj 769 323 adsr.m~;
-#A saved 50 10 0.75 1500 1 0 0 0 0 -1 0 -1 1;
+#A saved 50 10 0.75 1500 1 0 0 0 0 -1 -1 0 0;
 #A saved;
 #A saved;
 #A saved;
@@ -125,7 +125,7 @@
 #X obj 729 660 out~;
 #X obj 917 383 *~ 0.1;
 #X obj 580 349 vco.m~;
-#A saved 0 0 0 2 0.5 0 0 0 0 0;
+#A saved 0 0 0 2 0.5 0 0 0 0 0 0;
 #A saved;
 #A saved;
 #A saved;

@@ -3,7 +3,7 @@
 #X obj 153 365 out~;
 #X obj 580 34 declare -path else;
 #X obj 530 196 else/phaser.m~;
-#A saved 0.628849 1 0.743902 1 0 0 0;
+#A saved 0.628849 0.512196 0.743902 1 0 0 0;
 #A saved;
 #A saved;
 #A saved;

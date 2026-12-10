@@ -4,7 +4,7 @@
 #X obj 68 361 out~;
 #X obj 551 91 declare -path else;
 #X obj 418 133 flanger.m~;
-#A saved 0.101084 1 0 0.719512 1 0 0;
+#A saved 0.101084 0.553813 0 10.8939 1 2.32558 0;
 #A saved;
 #A saved;
 #A saved;

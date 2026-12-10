@@ -2,7 +2,7 @@
 #X declare -path else;
 #X obj 985 284 declare -path else;
 #X obj 117 196 nbx 4 14 -1e+37 1e+37 0 0 empty empty empty 0 -8 0 10 #dcdcdc #000000 #000000 0 256;
-#X obj 233 154 else/knob 50 0 50 2 25 empty empty #dfdfdf #7c7c7c black 1 0 0 0 1 320 0 0 0 empty empty 0 12 6 -15 0 1 0 0 0 0;
+#X obj 233 154 else/knob 50 0 50 2 25 empty empty #dfdfdf #7c7c7c black 1 0 0 0 1 320 0 0 0 empty empty 0 12 6 -15 0 1 0 0 0 0 0;
 #X floatatom 233 216 7 0 0 0 - - - 0;
 #X floatatom 171 216 8 0 0 0 - - - 0;
 #X text 229 117 detune in cents, f 8;
@@ -11,7 +11,7 @@
 #X obj 109 244 superosc~ 110 0 25, f 27;
 #X obj 145 299 out~;
 #X obj 342 618 superosc.m~;
-#A saved 0 0 -1 0 0 0 0 0 0 0 0;
+#A saved 0 0 0.5 0 0 0 0 0 0 0 0;
 #A saved;
 #A saved;
 #A saved;
@@ -32,10 +32,10 @@
 #X obj 650 432 *~;
 #X obj 830 379 op * -1 -0.615 -0.205 0 0.205 0.615 1, f 21;
 #X obj 830 424 cents2ratio;
-#X obj 830 283 knob 57 0 50 0 25 empty empty #dfdfdf #7c7c7c #000000 1 0 0 0 1 320 0 0 0 empty empty 0 12 6 -15 0 1 0 0 0 0;
+#X obj 830 283 knob 57 0 50 0 25 empty empty #dfdfdf #7c7c7c #000000 1 0 0 0 1 320 0 0 0 empty empty 0 12 6 -15 0 1 0 0 0 0 0;
 #X floatatom 830 353 5 0 0 0 - - - 0;
 #X obj 830 453 f2s~;
-#X obj 171 154 else/knob 50 0 1 2 0 empty empty #dfdfdf #7c7c7c #000000 1 0 0 0 1 320 0 0 0 empty empty 0 12 6 -15 0 1 0 0 0 0;
+#X obj 171 154 else/knob 50 0 1 2 0 empty empty #dfdfdf #7c7c7c #000000 1 0 0 0 1 320 0 0 0 empty empty 0 12 6 -15 0 1 0 0 0 0 0;
 #X obj 352 503 out~;
 #X obj 435 210 tgl 19 0 empty empty empty 0 -10 0 12 #dfdfdf #000000 #000000 0 1;
 #X msg 435 262 33;

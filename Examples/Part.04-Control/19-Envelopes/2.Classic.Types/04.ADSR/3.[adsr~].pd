@@ -61,7 +61,7 @@
 #X obj 379 596 adsr~ -minsus 500 -maxsus 500 -lin 50 150 0.5 250, f 19;
 #X obj 339 558 bng 21 250 50 0 empty empty empty 17 7 0 10 #dcdcdc #000000 #000000;
 #X obj 845 415 adsr.m~ 150 100 0.75 250;
-#A saved 150 100 0.75 250 1 0 0 0 0 0 1 0;
+#A saved 150 100 0.75 250 1 0 0 0 0 -1 -1 0 0;
 #A saved;
 #A saved;
 #A saved;

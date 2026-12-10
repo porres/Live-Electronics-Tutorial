@@ -26,7 +26,7 @@
 #N canvas 494 129 917 730 MERDA 0;
 #X obj 594 61 tgl 25 0 empty empty empty 0 -10 0 12 #dfdfdf #000000 #000000 0 1;
 #X obj 594 198 seq.m~;
-#A saved 0 0 1;
+#A saved 0 1 1;
 #A saved sequence 36 36 48 60 51 63 60 60 44 44 56 60 43 43 55 60;
 #A saved nsteps 16;
 #A saved bpms 62;
@@ -68,7 +68,7 @@
 #X msg 539 148 reset;
 #X obj 539 117 sel 0;
 #X obj 211 270 seq.m~;
-#A saved 0 0 1;
+#A saved 0 1 1;
 #A saved sequence 36 36 60 60 51 60 48 60 44 44 56 44 43 43 46 58;
 #A saved nsteps 16;
 #A saved bpms 62;
@@ -107,7 +107,7 @@
 #A saved;
 #A saved;
 #X obj 70 384 vco.m~;
-#A saved -0.05 0 0 3 0.9 0 0 0 0 0;
+#A saved -0.05 0 0 3 0.9 0 0 0 0 0 0;
 #A saved;
 #A saved;
 #A saved;
@@ -119,7 +119,7 @@
 #A saved;
 #A saved;
 #X obj 354 386 adsr.m~;
-#A saved 25 25 0.5 220 1 0 0 0 0 -1 0 -1 0;
+#A saved 25 25 0.5 220 1 0 0 0 0 -1 -1 0 0;
 #A saved;
 #A saved;
 #A saved;
@@ -151,7 +151,7 @@
 #A saved;
 #A saved;
 #X obj 211 385 vco.m~;
-#A saved 0.05 0 0 3 0.9 0 0 0 0 0;
+#A saved 0.05 0 0 3 0.9 0 0 0 0 0 0;
 #A saved;
 #A saved;
 #A saved;
@@ -167,7 +167,7 @@
 #A saved;
 #A saved;
 #X obj 434 270 vco.m~;
-#A saved -0.1 0 0 2 0.5 0 0 0 0 0;
+#A saved -0.1 0 0 2 0.5 0 0 0 0 0 0;
 #A saved;
 #A saved;
 #A saved;
@@ -179,7 +179,7 @@
 #A saved;
 #A saved;
 #X obj 737 270 adsr.m~;
-#A saved 50 200 0 0 1 0 0 0 0 0 0 -1 0;
+#A saved 50 200 0 0 1 0 0 0 0 0 -1 0 0;
 #A saved;
 #A saved;
 #A saved;
@@ -211,7 +211,7 @@
 #A saved;
 #A saved;
 #X obj 594 270 vco.m~;
-#A saved 0.1 0 0 2 0.5 0 0 0 0 0;
+#A saved 0.1 0 0 2 0.5 0 0 0 0 0 0;
 #A saved;
 #A saved;
 #A saved;
