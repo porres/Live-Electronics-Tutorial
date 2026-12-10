@@ -53,7 +53,6 @@
 #X obj 165 276 delread4~ \$0-fb1;
 #X obj 274 437 delwrite~ \$0-fb1 1000;
 #X obj 292 206 f2s~;
-#X msg 343 390 clear;
 #X connect 0 0 4 0;
 #X connect 1 0 19 0;
 #X connect 3 0 16 0;
@@ -69,7 +68,6 @@
 #X connect 16 0 6 1;
 #X connect 17 0 14 0;
 #X connect 19 0 11 1;
-#X connect 20 0 18 0;
 #X restore 80 546 pd Feedback_Lowpass_1st;
 #X f 25;
 #N canvas 445 182 511 556 Feedback_Lowpass_2nd 0;

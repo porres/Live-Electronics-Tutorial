@@ -26,7 +26,7 @@
 #X obj 619 329 r \$0-i_fm;
 #X obj 273 369 expr $f1 / (mod * 2*pi);
 #X obj 153 370 sine~;
-#X obj 121 480 ouT~;
+#X obj 121 480 out~;
 #X obj 121 433 sine~;
 #X obj 535 482 out~;
 #X obj 434 231 s \$0-i_pm;
